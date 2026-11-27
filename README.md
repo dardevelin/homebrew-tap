@@ -14,6 +14,7 @@ Then install any of them by name, or skip the tap step and use the full name.
 | [gensystray](https://github.com/dardevelin/gensystray) | A system tray icon configured with a config file | `brew install --cask dardevelin/tap/gensystray` |
 | [domain-probe](https://github.com/dardevelin/domain-probe) | Fast, thorough domain intelligence from the terminal | `brew install dardevelin/tap/domain-probe` |
 | [ARCSessions](https://github.com/dardevelin/arcsessions-releases) | Route, mix and record the audio of each app, with a virtual microphone | `brew install --cask dardevelin/tap/arcsessions` |
+| [Wokki](https://github.com/dardevelin/wokki-releases) | Chat and voice on Mumble servers, with private messages between Wokkis (macOS 27 or later) | `brew install --cask dardevelin/tap/wokki` |
 
 Upgrading: `brew upgrade`, or one tool, for example `brew upgrade --cask clwokki`.
 
