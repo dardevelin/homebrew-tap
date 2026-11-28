@@ -1,6 +1,6 @@
 cask "arcsessions" do
-  version "0.23.0"
-  sha256 "a99a99eed40b7a488fab6390edab455778615c9f052a6a738d6abf7ffaefbbb6"
+  version "0.24.0"
+  sha256 "e3c144084c8d031c4f95d79deb186b6836b3190464b61fff27e796fdf69354d1"
 
   url "https://github.com/dardevelin/arcsessions-releases/releases/download/v#{version}/ARCSessions-#{version}.dmg"
   name "ARCSessions"
