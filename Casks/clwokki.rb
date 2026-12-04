@@ -1,6 +1,6 @@
 cask "clwokki" do
-  version "0.25.1"
-  sha256 "6842d4abd0b1f3cbf5ace044702a40ed297a4ef0dde0e09aa4033da91d71c2b9"
+  version "0.33.0"
+  sha256 "76b847c134ab6f0b17e7367fa01a2f5bf8ac0cb02f563dfb3b6e4053ddbcb450"
 
   url "https://github.com/dardevelin/clwokki-releases/releases/download/clwokki-v#{version}/clwokki-#{version}-macos.zip"
   name "clwokki"
