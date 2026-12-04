@@ -1,7 +1,7 @@
 class Clwokki < Formula
   desc "Voice and chat on Mumble servers from the terminal"
   homepage "https://github.com/dardevelin/clwokki-releases"
-  version "0.25.1"
+  version "0.33.0"
   license :cannot_represent
 
   depends_on :linux
@@ -9,12 +9,12 @@ class Clwokki < Formula
   # Linux only (a Mac takes the cask): each architecture's archive.
   on_linux do
     on_intel do
-      url "https://github.com/dardevelin/clwokki-releases/releases/download/clwokki-v0.25.1/clwokki-0.25.1-linux-x86_64.tar.gz"
-      sha256 "cb8dff953535fe8bc57401d0f0d984f0da57891a231496ac11d0f3d918325e3a"
+      url "https://github.com/dardevelin/clwokki-releases/releases/download/clwokki-v0.33.0/clwokki-0.33.0-linux-x86_64.tar.gz"
+      sha256 "5bff79e372b7f564eceda7679b939198bd9a633882bd410f7ac3f1b6b807dd24"
     end
     on_arm do
-      url "https://github.com/dardevelin/clwokki-releases/releases/download/clwokki-v0.25.1/clwokki-0.25.1-linux-aarch64.tar.gz"
-      sha256 "6700582659a7eeb995b59bd4cccc184df75597d5c4e0008ba01162ddaab3f96b"
+      url "https://github.com/dardevelin/clwokki-releases/releases/download/clwokki-v0.33.0/clwokki-0.33.0-linux-aarch64.tar.gz"
+      sha256 "98a60de04c835be5798d25cf6afed211a48cdc6f00c6c1998f449393415c9f78"
     end
   end
 
