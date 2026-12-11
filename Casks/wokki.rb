@@ -1,6 +1,6 @@
 cask "wokki" do
-  version "0.69.0"
-  sha256 "a32cd1b7fb210bd2323cd8a86934be9e4e0f0a3375c1431c42b8a5b2c553d0d1"
+  version "0.70.0"
+  sha256 "741c039a2390a102f4de7bdeabe205ab5a7057aa633e8256284014b355761093"
 
   url "https://github.com/dardevelin/wokki-releases/releases/download/wokki-mac-v#{version}/Wokki-Mac-#{version}.dmg"
   name "Wokki"
