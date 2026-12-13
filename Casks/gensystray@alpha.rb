@@ -1,6 +1,6 @@
 cask "gensystray@alpha" do
-  version "3.0.0-alpha.3"
-  sha256 "88cfd6bf1b3cefbfb0a5a3aa8dfe1241213341870bbf38e90b26b3f3de3f2b5b"
+  version "3.0.0-alpha.4"
+  sha256 "180d2672fb8e97a8743dc629861cc10806173f320ea2db8e07abc0708ec7abe5"
 
   url "https://github.com/dardevelin/gensystray/releases/download/v#{version}/GenSysTray-#{version}-macos.zip"
   name "GenSysTray"
