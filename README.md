@@ -12,6 +12,7 @@ Then install any of them by name, or skip the tap step and use the full name.
 |------|------------|---------|
 | [clwokki](https://github.com/dardevelin/clwokki-releases) | Voice and chat on Mumble servers from the terminal, a status bar and the Mac's menu bar | macOS: `brew install --cask dardevelin/tap/clwokki`<br>Linux: `brew install dardevelin/tap/clwokki` |
 | [gensystray](https://github.com/dardevelin/gensystray) | A system tray icon configured with a config file | `brew install --cask dardevelin/tap/gensystray` |
+| [gensystray 3 (pre-release)](https://github.com/dardevelin/gensystray/releases) | gensystray 3, rewritten in Rust; reads the same config. Install it instead of `gensystray`, not next to it | `brew install --cask dardevelin/tap/gensystray@alpha` |
 | [domain-probe](https://github.com/dardevelin/domain-probe) | Fast, thorough domain intelligence from the terminal | `brew install dardevelin/tap/domain-probe` |
 | [ARCSessions](https://github.com/dardevelin/arcsessions-releases) | Route, mix and record the audio of each app, with a virtual microphone | `brew install --cask dardevelin/tap/arcsessions` |
 | [Wokki](https://github.com/dardevelin/wokki-releases) | Chat and voice on Mumble servers, with private messages between Wokkis (macOS 27 or later) | `brew install --cask dardevelin/tap/wokki` |
