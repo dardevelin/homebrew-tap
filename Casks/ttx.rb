@@ -12,7 +12,6 @@ cask "ttx" do
     strategy :github_latest
   end
 
-  conflicts_with formula: "fonttools"
   depends_on :macos
 
   binary "ttx"
@@ -28,6 +27,7 @@ cask "ttx" do
     ttx keeps its config, identity, trusted peers and received files in
     ~/.config/ttx-graphen. Uninstalling, also with --zap, leaves them there.
 
-    fonttools also installs a command named ttx, so only one can be installed.
+    fonttools also installs a command named ttx; with both installed, the
+    one first on your PATH runs, so uninstall one or call it by full path.
   EOS
 end
