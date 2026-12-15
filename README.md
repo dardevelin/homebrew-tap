@@ -15,6 +15,7 @@ Then install any of them by name, or skip the tap step and use the full name.
 | [gensystray 3 (pre-release)](https://github.com/dardevelin/gensystray/releases) | gensystray 3, rewritten in Rust; reads the same config. Install it instead of `gensystray`, not next to it | `brew install --cask dardevelin/tap/gensystray@alpha` |
 | [domain-probe](https://github.com/dardevelin/domain-probe) | Fast, thorough domain intelligence from the terminal | `brew install dardevelin/tap/domain-probe` |
 | [ARCSessions](https://github.com/dardevelin/arcsessions-releases) | Route, mix and record the audio of each app, with a virtual microphone | `brew install --cask dardevelin/tap/arcsessions` |
+| [ttx](https://github.com/dardevelin/ttx-releases) | (alpha) Move files between your own machines on the local network, fast; pair by code, send over TLS | macOS: `brew install --cask dardevelin/tap/ttx`<br>Linux: `brew install dardevelin/tap/ttx` |
 | [Wokki](https://github.com/dardevelin/wokki-releases) | Chat and voice on Mumble servers, with private messages between Wokkis (macOS 27 or later) | `brew install --cask dardevelin/tap/wokki` |
 
 Upgrading: `brew upgrade`, or one tool, for example `brew upgrade --cask clwokki`.
