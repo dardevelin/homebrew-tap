@@ -1,6 +1,6 @@
 cask "ttx" do
-  version "0.1.0-alpha.2"
-  sha256 "83214367944d3ceb54a757468a3f209e17fde58498bdde6e4fca1043bb107999"
+  version "0.1.0-alpha.3"
+  sha256 "b1ce7dc74f2f28cf434d886086c008e43dbea91d5aae01c7d963608fd0b39f57"
 
   url "https://github.com/dardevelin/ttx-releases/releases/download/v#{version}/ttx-#{version}-macos.zip"
   name "ttx"
@@ -25,10 +25,12 @@ cask "ttx" do
     notarized, arm64 and Intel); the cask links it onto your PATH.
     Start the agent with: ttx serve
     Pair two machines: ttx pair on one, then the code it shows on the other.
-    Then: ttx send PATH ADDR. Files arrive in the other machine's inbox.
+    Then: ttx send PATH NAME. Files arrive in the other machine's inbox.
 
-    ttx keeps its config, identity, trusted peers and received files in
-    ~/.config/ttx-graphen. Uninstalling, also with --zap, leaves them there.
+    Settings: ~/.config/ttx/config.toml (ttx config set KEY VALUE).
+    Identity, trusted machines and received files: ~/.local/state/ttx.
+    Coming from alpha.2 (which used ~/.config/ttx-graphen): pair again once.
+    Uninstalling, also with --zap, leaves these folders in place.
 
     fonttools also installs a command named ttx; with both installed, the
     one first on your PATH runs, so uninstall one or call it by full path.
