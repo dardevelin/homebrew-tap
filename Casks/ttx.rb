@@ -1,6 +1,6 @@
 cask "ttx" do
-  version "0.1.0-alpha.6"
-  sha256 "4e083a0c1ec768d98c38401ed2f3619efa144b8e93ea7253bc2b4040492a2fa4"
+  version "0.1.0-alpha.7"
+  sha256 "2bf7f19a55e9838e9684d2f835866755d15e45b71e320546237ee299c80b1fcf"
 
   url "https://github.com/dardevelin/ttx-releases/releases/download/v#{version}/ttx-#{version}-macos.zip"
   name "ttx"
@@ -18,7 +18,10 @@ cask "ttx" do
   app "ttx.app"
   binary "#{appdir}/ttx.app/Contents/Helpers/ttx"
 
-  uninstall quit: "com.dbrasdasilva.ttx"
+  # Signalled when uninstalling only: on an upgrade the reopened app restarts
+  # the background agent itself, once no files are moving.
+  uninstall quit:   "com.dbrasdasilva.ttx",
+            signal: ["TERM", "com.dbrasdasilva.ttx.agent"]
 
   caveats <<~EOS
     ttx is in alpha: commands and settings may change before 1.0, so use the
@@ -26,7 +29,8 @@ cask "ttx" do
     ttx.app is the menu bar app: open it once and it starts the agent, shows
     your machines and pairs new ones. It carries the ttx command, which the
     cask links onto your PATH (Developer ID signed and notarized, arm64 and
-    Intel). Without the app, start the agent with: ttx serve
+    Intel). To receive files with the app closed, choose Run ttx: In the
+    Background in its Settings. Without the app: ttx serve
     Pair two machines: ttx pair on one, then the code it shows on the other.
     Then: ttx send PATH NAME. Files arrive in the other machine's inbox.
 
