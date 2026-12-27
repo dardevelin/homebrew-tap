@@ -1,7 +1,7 @@
 class Ttx < Formula
   desc "Move files between your own machines on the local network, fast"
   homepage "https://github.com/dardevelin/ttx-releases"
-  version "0.1.0-alpha.7"
+  version "0.1.0-alpha.8"
   license :cannot_represent
 
   depends_on :linux
@@ -9,12 +9,12 @@ class Ttx < Formula
   # Linux only (a Mac takes the cask): each architecture's static binary.
   on_linux do
     on_intel do
-      url "https://github.com/dardevelin/ttx-releases/releases/download/v0.1.0-alpha.7/ttx-0.1.0-alpha.7-linux-x86_64.tar.gz"
-      sha256 "435df28a67228ec6cdba63bf0cca422e87e8e20d074ed5bdb3cf6b934260980c"
+      url "https://github.com/dardevelin/ttx-releases/releases/download/v0.1.0-alpha.8/ttx-0.1.0-alpha.8-linux-x86_64.tar.gz"
+      sha256 "5110b6c11486c8549fb6470eee4bc992ad958ca5ed1aa660965e5231e687936a"
     end
     on_arm do
-      url "https://github.com/dardevelin/ttx-releases/releases/download/v0.1.0-alpha.7/ttx-0.1.0-alpha.7-linux-aarch64.tar.gz"
-      sha256 "4b57aa90bf2e794e13dfc9e3ab76d9a98e72a48aa9a08bd63c8c6bab3741a4ac"
+      url "https://github.com/dardevelin/ttx-releases/releases/download/v0.1.0-alpha.8/ttx-0.1.0-alpha.8-linux-aarch64.tar.gz"
+      sha256 "542a04bfbf0bd58a746943838087b5f805f895977de52b27b45053ec266b287b"
     end
   end
 
