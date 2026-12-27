@@ -1,6 +1,6 @@
 cask "ttx" do
-  version "0.1.0-alpha.8"
-  sha256 "d869d4f6d5b9baa4e51e1c924a8077b42826e8626cc6d12c85476f73ec2c4f19"
+  version "0.1.0-alpha.9"
+  sha256 "4caf84be3d3ccb2318f8178d0f87c1bd4173a54f063f387a35b701785fe393d0"
 
   url "https://github.com/dardevelin/ttx-releases/releases/download/v#{version}/ttx-#{version}-macos.zip"
   name "ttx"
